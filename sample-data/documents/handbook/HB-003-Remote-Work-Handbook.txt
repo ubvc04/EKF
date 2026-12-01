@@ -1,0 +1,6 @@
+Remote Work Handbook
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: HR
+Source Type: handbook
+
+Remote workers must use approved VPN, secure Wi-Fi, and company-managed devices. Report connectivity issues to Network Support and security concerns to Security Operations.

@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Network Support",
+    "contact": "network-support@technova.demo",
+    "handles": [
+      "vpn",
+      "network",
+      "connectivity",
+      "firewall"
+    ],
+    "department": "Network Support"
+  },
+  {
+    "name": "IT Helpdesk",
+    "contact": "helpdesk@technova.demo",
+    "handles": [
+      "password",
+      "login",
+      "laptop",
+      "email",
+      "access"
+    ],
+    "department": "IT"
+  },
+  {
+    "name": "Security Operations",
+    "contact": "secops@technova.demo",
+    "handles": [
+      "security incident",
+      "phishing",
+      "access review",
+      "mfa"
+    ],
+    "department": "Security"
+  },
+  {
+    "name": "HR Operations",
+    "contact": "hr-ops@technova.demo",
+    "handles": [
+      "leave",
+      "onboarding",
+      "policy",
+      "benefits"
+    ],
+    "department": "HR"
+  }
+]

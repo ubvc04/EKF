@@ -1,0 +1,6 @@
+Training and Compliance Policy
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: HR
+Source Type: policy
+
+Security awareness training is mandatory annually. Role-specific training is assigned by department managers and tracked in NovaPortal.

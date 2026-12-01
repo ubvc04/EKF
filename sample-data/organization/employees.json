@@ -1,0 +1,137 @@
+[
+  {
+    "id": "E001",
+    "name": "Ava Admin",
+    "email": "admin@technova.demo",
+    "department": "IT",
+    "role": "ADMIN",
+    "manager": "",
+    "title": "IT Director"
+  },
+  {
+    "id": "E002",
+    "name": "Evan Employee",
+    "email": "employee@technova.demo",
+    "department": "Engineering",
+    "role": "EMPLOYEE",
+    "manager": "Priya Patil",
+    "title": "Software Engineer"
+  },
+  {
+    "id": "E003",
+    "name": "Harper HR",
+    "email": "hr@technova.demo",
+    "department": "HR",
+    "role": "EMPLOYEE",
+    "manager": "",
+    "title": "HR Manager"
+  },
+  {
+    "id": "E004",
+    "name": "Noah Nair",
+    "email": "noah.nair@technova.demo",
+    "department": "Network Support",
+    "role": "EMPLOYEE",
+    "manager": "Ava Admin",
+    "title": "Network Lead"
+  },
+  {
+    "id": "E005",
+    "name": "Samir Sec",
+    "email": "samir.sec@technova.demo",
+    "department": "Security",
+    "role": "EMPLOYEE",
+    "manager": "",
+    "title": "Security Manager"
+  },
+  {
+    "id": "E006",
+    "name": "Priya Patil",
+    "email": "priya.patil@technova.demo",
+    "department": "Engineering",
+    "role": "EMPLOYEE",
+    "manager": "",
+    "title": "Engineering Manager"
+  },
+  {
+    "id": "E007",
+    "name": "Ravi Kumar",
+    "email": "ravi.kumar@technova.demo",
+    "department": "Engineering",
+    "role": "EMPLOYEE",
+    "manager": "Priya Patil",
+    "title": "DevOps Engineer"
+  },
+  {
+    "id": "E008",
+    "name": "Maya Iyer",
+    "email": "maya.iyer@technova.demo",
+    "department": "IT",
+    "role": "EMPLOYEE",
+    "manager": "Ava Admin",
+    "title": "IT Support Analyst"
+  },
+  {
+    "id": "E009",
+    "name": "Kiran Rao",
+    "email": "kiran.rao@technova.demo",
+    "department": "Network Support",
+    "role": "EMPLOYEE",
+    "manager": "Noah Nair",
+    "title": "Network Engineer"
+  },
+  {
+    "id": "E010",
+    "name": "Lina Das",
+    "email": "lina.das@technova.demo",
+    "department": "HR",
+    "role": "EMPLOYEE",
+    "manager": "Harper HR",
+    "title": "HR Specialist"
+  },
+  {
+    "id": "E011",
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@technova.demo",
+    "department": "Security",
+    "role": "EMPLOYEE",
+    "manager": "Samir Sec",
+    "title": "Security Analyst"
+  },
+  {
+    "id": "E012",
+    "name": "Neha Shah",
+    "email": "neha.shah@technova.demo",
+    "department": "Engineering",
+    "role": "EMPLOYEE",
+    "manager": "Priya Patil",
+    "title": "QA Engineer"
+  },
+  {
+    "id": "E013",
+    "name": "Tom Lee",
+    "email": "tom.lee@technova.demo",
+    "department": "IT",
+    "role": "EMPLOYEE",
+    "manager": "Ava Admin",
+    "title": "Identity Admin"
+  },
+  {
+    "id": "E014",
+    "name": "Sara Kim",
+    "email": "sara.kim@technova.demo",
+    "department": "Engineering",
+    "role": "EMPLOYEE",
+    "manager": "Priya Patil",
+    "title": "Product Owner"
+  },
+  {
+    "id": "E015",
+    "name": "Dev Patel",
+    "email": "dev.patel@technova.demo",
+    "department": "Network Support",
+    "role": "EMPLOYEE",
+    "manager": "Noah Nair",
+    "title": "Support Engineer"
+  }
+]

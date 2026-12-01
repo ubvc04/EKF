@@ -1,0 +1,6 @@
+Leave Policy
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: HR
+Source Type: policy
+
+Employees must submit planned leave requests at least 5 business days in advance through NovaPortal. Emergency leave should be reported to manager and HR Operations within 24 hours. Leave balances are tracked in Pulse HR.

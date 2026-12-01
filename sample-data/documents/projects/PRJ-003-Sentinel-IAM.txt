@@ -1,0 +1,6 @@
+Sentinel IAM Overview
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Security
+Source Type: project
+
+Sentinel IAM is a security initiative owned by Samir Sec. It focuses on MFA enforcement, access reviews, and privileged access workflows. Network Support and IT coordinate implementation.

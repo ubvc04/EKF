@@ -1,0 +1,6 @@
+IT Self-Service Handbook
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: IT
+Source Type: handbook
+
+Common self-service actions: password reset, MFA re-registration, VPN client update, NovaPortal access checks. Escalate unresolved issues via ticketing.

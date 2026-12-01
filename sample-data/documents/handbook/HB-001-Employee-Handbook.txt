@@ -1,0 +1,6 @@
+Employee Handbook - Welcome
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: HR
+Source Type: handbook
+
+Welcome to TechNova Solutions. This handbook is synthetic demo content. Employees should use NovaPortal for HR requests, IT Helpdesk for technical issues, and Security Operations for security incidents.

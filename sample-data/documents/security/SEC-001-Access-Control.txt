@@ -1,0 +1,6 @@
+Access Control Policy
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Security
+Source Type: security
+
+Access follows least privilege. Privileged VPN/admin access requires manager and Security approval. Quarterly access reviews are mandatory for sensitive systems.

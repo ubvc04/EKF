@@ -1,0 +1,6 @@
+NovaPortal Overview
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Engineering
+Source Type: project
+
+NovaPortal is the employee self-service portal owned by Sara Kim. It supports leave requests, onboarding checklists, and policy access. IT Helpdesk handles login issues; HR Operations handles policy/process content.

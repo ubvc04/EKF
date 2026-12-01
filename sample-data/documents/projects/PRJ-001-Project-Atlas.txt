@@ -1,0 +1,6 @@
+Project Atlas Overview
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Engineering
+Source Type: project
+
+Project Atlas is an internal knowledge and workflow modernization project owned by Priya Patil (Engineering Manager). Atlas Squad includes Ravi Kumar, Neha Shah, and Sara Kim. It handles sensitive internal documentation and requires access control and audit logging.

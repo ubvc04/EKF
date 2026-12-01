@@ -1,0 +1,6 @@
+Device Compliance Checklist
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: IT
+Source Type: it_guide
+
+Company devices must have disk encryption, EDR agent, latest patches, and approved VPN client. Non-compliant devices may be blocked from remote access.

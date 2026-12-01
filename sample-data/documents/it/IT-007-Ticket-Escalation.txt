@@ -1,0 +1,6 @@
+IT Ticket Escalation Matrix
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: IT
+Source Type: it_guide
+
+Password/login: IT Helpdesk. VPN/network: Network Support. Security incidents/phishing: Security Operations. HR systems: HR Operations. Escalate P1 incidents immediately via on-call.

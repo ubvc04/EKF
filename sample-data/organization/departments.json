@@ -1,0 +1,57 @@
+[
+  {
+    "id": "D-IT",
+    "name": "IT",
+    "head": "Ava Admin",
+    "location": "Bangalore",
+    "responsibilities": [
+      "Identity and access",
+      "Endpoint support",
+      "IT operations"
+    ]
+  },
+  {
+    "id": "D-NET",
+    "name": "Network Support",
+    "head": "Noah Nair",
+    "location": "Bangalore",
+    "responsibilities": [
+      "VPN",
+      "Network connectivity",
+      "Firewall escalations"
+    ]
+  },
+  {
+    "id": "D-HR",
+    "name": "HR",
+    "head": "Harper HR",
+    "location": "Hyderabad",
+    "responsibilities": [
+      "Leave policy",
+      "Onboarding",
+      "Employee relations"
+    ]
+  },
+  {
+    "id": "D-SEC",
+    "name": "Security",
+    "head": "Samir Sec",
+    "location": "Pune",
+    "responsibilities": [
+      "Security policy",
+      "Incident response",
+      "Access reviews"
+    ]
+  },
+  {
+    "id": "D-ENG",
+    "name": "Engineering",
+    "head": "Priya Patil",
+    "location": "Bangalore",
+    "responsibilities": [
+      "Product engineering",
+      "Project delivery",
+      "Platform maintenance"
+    ]
+  }
+]

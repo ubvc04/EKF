@@ -1,0 +1,6 @@
+MFA and Authentication Policy
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Security
+Source Type: security
+
+MFA is required for VPN, email, and privileged systems. Users must report lost MFA devices to IT Helpdesk immediately. Exceptions require Security approval.

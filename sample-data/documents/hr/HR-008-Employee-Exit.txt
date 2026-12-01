@@ -1,0 +1,6 @@
+Employee Exit Procedure
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: HR
+Source Type: policy
+
+Managers initiate exit checklist. IT disables access within 24 hours of departure. HR conducts exit interview and confirms asset return.

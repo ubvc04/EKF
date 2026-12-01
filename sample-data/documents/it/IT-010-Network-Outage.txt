@@ -1,0 +1,6 @@
+Network Outage Procedure
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Network Support
+Source Type: it_guide
+
+During outages, Network Support posts status updates in internal channel and updates incident ticket. Employees should avoid repeated reconnect attempts and follow status page.

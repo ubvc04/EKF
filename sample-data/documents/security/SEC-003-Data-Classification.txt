@@ -1,0 +1,6 @@
+Data Classification Policy
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Security
+Source Type: security
+
+Data is classified as Public, Internal, Confidential, or Restricted. Confidential and Restricted data must not be shared in unauthorized channels or uploaded to unapproved tools.

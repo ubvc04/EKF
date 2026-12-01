@@ -1,0 +1,6 @@
+Security Essentials Handbook
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Security
+Source Type: handbook
+
+Always verify sender identity, use MFA, and report suspicious activity. Never share credentials. Follow data classification and acceptable use policies.

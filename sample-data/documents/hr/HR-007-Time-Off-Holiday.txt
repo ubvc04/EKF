@@ -1,0 +1,6 @@
+Holiday Calendar and Time Off
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: HR
+Source Type: policy
+
+Holiday calendars are published annually by HR. Unused leave carryover limits require manager approval and must comply with local policy.

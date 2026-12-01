@@ -1,0 +1,6 @@
+SSO Troubleshooting Guide
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: IT
+Source Type: it_guide
+
+Check account active status, group membership, and MFA enrollment. For application-specific access, confirm role assignment and manager approval.

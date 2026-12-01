@@ -1,0 +1,6 @@
+Remote Work Policy
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: HR
+Source Type: policy
+
+TechNova Solutions allows hybrid remote work with manager approval. Employees must be available during core hours 10:00-16:00 local time. VPN and approved devices are required for remote access to internal systems.

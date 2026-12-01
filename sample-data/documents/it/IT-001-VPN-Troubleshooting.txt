@@ -1,0 +1,6 @@
+VPN Troubleshooting Guide
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Network Support
+Source Type: it_guide
+
+If VPN is not working: 1) Verify username/password and MFA. 2) Update GlobalProtect VPN client to latest approved version. 3) Check internet connectivity. 4) Restart VPN service/device. 5) If issue persists, raise ticket with Network Support. Include error message, client version, and timestamp.

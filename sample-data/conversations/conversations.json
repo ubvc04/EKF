@@ -1,0 +1,651 @@
+[
+  {
+    "id": "C-001",
+    "title": "VPN not working after update",
+    "department": "IT",
+    "support_team": "Network Support",
+    "participants": [
+      "Evan Employee",
+      "Maya Iyer"
+    ],
+    "messages": [
+      {
+        "sender": "Evan Employee",
+        "content": "My VPN stopped working after I updated GlobalProtect."
+      },
+      {
+        "sender": "Maya Iyer",
+        "content": "Please confirm MFA succeeded and share the client version."
+      },
+      {
+        "sender": "Evan Employee",
+        "content": "MFA succeeded, client is 6.2.1, tunnel drops immediately."
+      },
+      {
+        "sender": "Maya Iyer",
+        "content": "Try reinstalling the latest approved client and reboot. If it persists, I will route to Network Support."
+      }
+    ],
+    "action_items": [
+      "Reinstall VPN client",
+      "Escalate to Network Support if unresolved"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-002",
+    "title": "VPN ticket follow-up",
+    "department": "Network Support",
+    "support_team": "Network Support",
+    "participants": [
+      "Evan Employee",
+      "Noah Nair"
+    ],
+    "messages": [
+      {
+        "sender": "Evan Employee",
+        "content": "I reinstalled VPN but still cannot connect."
+      },
+      {
+        "sender": "Noah Nair",
+        "content": "I see TKT-1001 is open. We are checking gateway logs."
+      },
+      {
+        "sender": "Noah Nair",
+        "content": "Please keep the ticket updated; do not use unapproved VPN clients."
+      }
+    ],
+    "action_items": [
+      "Update TKT-1001",
+      "Use approved VPN client"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-003",
+    "title": "Remote work policy question",
+    "department": "HR",
+    "support_team": "HR",
+    "participants": [
+      "Evan Employee",
+      "Harper HR"
+    ],
+    "messages": [
+      {
+        "sender": "Evan Employee",
+        "content": "Can I work remotely two days a week?"
+      },
+      {
+        "sender": "Harper HR",
+        "content": "Hybrid remote work is allowed with manager approval. Check the Remote Work Policy in NovaPortal."
+      },
+      {
+        "sender": "Evan Employee",
+        "content": "Do I need VPN?"
+      },
+      {
+        "sender": "Harper HR",
+        "content": "Yes, use approved VPN and company-managed device for internal systems."
+      }
+    ],
+    "action_items": [
+      "Get manager approval",
+      "Follow remote work policy"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-004",
+    "title": "Password reset issue",
+    "department": "IT",
+    "support_team": "IT",
+    "participants": [
+      "Lina Das",
+      "Maya Iyer"
+    ],
+    "messages": [
+      {
+        "sender": "Lina Das",
+        "content": "I am locked out after password reset attempts."
+      },
+      {
+        "sender": "Maya Iyer",
+        "content": "Use self-service reset after identity verification. I can unlock your account if needed."
+      },
+      {
+        "sender": "Lina Das",
+        "content": "Please unlock it."
+      },
+      {
+        "sender": "Maya Iyer",
+        "content": "Ticket TKT-1002 is in progress."
+      }
+    ],
+    "action_items": [
+      "Verify identity",
+      "Track TKT-1002"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-005",
+    "title": "Project Atlas access",
+    "department": "Engineering",
+    "support_team": "Security",
+    "participants": [
+      "Neha Shah",
+      "Samir Sec"
+    ],
+    "messages": [
+      {
+        "sender": "Neha Shah",
+        "content": "I need access to Project Atlas staging."
+      },
+      {
+        "sender": "Samir Sec",
+        "content": "Access requires manager approval and least-privilege role assignment."
+      },
+      {
+        "sender": "Neha Shah",
+        "content": "Manager approved. Ticket is TKT-1005."
+      },
+      {
+        "sender": "Samir Sec",
+        "content": "Security Ops will review the request."
+      }
+    ],
+    "action_items": [
+      "Review TKT-1005",
+      "Grant least-privilege access"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-006",
+    "title": "NovaPortal login loop",
+    "department": "IT",
+    "support_team": "IT",
+    "participants": [
+      "Sara Kim",
+      "Tom Lee"
+    ],
+    "messages": [
+      {
+        "sender": "Sara Kim",
+        "content": "NovaPortal keeps redirecting after SSO."
+      },
+      {
+        "sender": "Tom Lee",
+        "content": "Clear cache and check SSO group membership. If needed open ticket."
+      },
+      {
+        "sender": "Sara Kim",
+        "content": "I opened TKT-1009."
+      }
+    ],
+    "action_items": [
+      "Check SSO",
+      "Track TKT-1009"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-007",
+    "title": "Phishing report",
+    "department": "Security",
+    "support_team": "Security",
+    "participants": [
+      "Harper HR",
+      "Arjun Mehta"
+    ],
+    "messages": [
+      {
+        "sender": "Harper HR",
+        "content": "I got a suspicious email asking for credentials."
+      },
+      {
+        "sender": "Arjun Mehta",
+        "content": "Report it via phishing button, do not click links. We created TKT-1008."
+      }
+    ],
+    "action_items": [
+      "Investigate phishing",
+      "User awareness"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-008",
+    "title": "Leave request timing",
+    "department": "HR",
+    "support_team": "HR",
+    "participants": [
+      "Ravi Kumar",
+      "Lina Das"
+    ],
+    "messages": [
+      {
+        "sender": "Ravi Kumar",
+        "content": "How early should I submit leave?"
+      },
+      {
+        "sender": "Lina Das",
+        "content": "Planned leave should be submitted at least 5 business days in advance in NovaPortal."
+      }
+    ],
+    "action_items": [
+      "Submit leave in NovaPortal"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-009",
+    "title": "MFA delay",
+    "department": "IT",
+    "support_team": "IT",
+    "participants": [
+      "Lina Das",
+      "Maya Iyer"
+    ],
+    "messages": [
+      {
+        "sender": "Lina Das",
+        "content": "MFA codes arrive late."
+      },
+      {
+        "sender": "Maya Iyer",
+        "content": "Check device time sync and re-register authenticator. Ticket TKT-1004 is open."
+      }
+    ],
+    "action_items": [
+      "Resync MFA",
+      "Track TKT-1004"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-010",
+    "title": "VPN certificate expired",
+    "department": "Network Support",
+    "support_team": "Network Support",
+    "participants": [
+      "Kiran Rao",
+      "Noah Nair"
+    ],
+    "messages": [
+      {
+        "sender": "Kiran Rao",
+        "content": "My VPN cert expired."
+      },
+      {
+        "sender": "Noah Nair",
+        "content": "We need to reissue certificate. TKT-1010 is open."
+      }
+    ],
+    "action_items": [
+      "Reissue certificate",
+      "Track TKT-1010"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-011",
+    "title": "Onboarding checklist",
+    "department": "HR",
+    "support_team": "HR",
+    "participants": [
+      "Neha Shah",
+      "Harper HR"
+    ],
+    "messages": [
+      {
+        "sender": "Neha Shah",
+        "content": "Where is onboarding checklist?"
+      },
+      {
+        "sender": "Harper HR",
+        "content": "In NovaPortal, complete within 7 days. IT and Security tasks are included."
+      }
+    ],
+    "action_items": [
+      "Complete onboarding checklist"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-012",
+    "title": "Project Atlas owner",
+    "department": "Engineering",
+    "support_team": "Engineering",
+    "participants": [
+      "Evan Employee",
+      "Priya Patil"
+    ],
+    "messages": [
+      {
+        "sender": "Evan Employee",
+        "content": "Who owns Project Atlas?"
+      },
+      {
+        "sender": "Priya Patil",
+        "content": "I own Project Atlas. Sara Kim is product owner; Ravi and Neha are on Atlas Squad."
+      }
+    ],
+    "action_items": [
+      "Contact Atlas owner"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-013",
+    "title": "VPN approval",
+    "department": "Security",
+    "support_team": "Security",
+    "participants": [
+      "Ravi Kumar",
+      "Samir Sec"
+    ],
+    "messages": [
+      {
+        "sender": "Ravi Kumar",
+        "content": "I need privileged VPN access."
+      },
+      {
+        "sender": "Samir Sec",
+        "content": "Privileged VPN access requires manager and Security approval. TKT-1003 is pending approval."
+      }
+    ],
+    "action_items": [
+      "Obtain approvals"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-014",
+    "title": "Device compliance",
+    "department": "IT",
+    "support_team": "IT",
+    "participants": [
+      "Dev Patel",
+      "Tom Lee"
+    ],
+    "messages": [
+      {
+        "sender": "Dev Patel",
+        "content": "My laptop says non-compliant."
+      },
+      {
+        "sender": "Tom Lee",
+        "content": "Check encryption, EDR, patches, and VPN client version per Device Compliance Checklist."
+      }
+    ],
+    "action_items": [
+      "Remediate compliance"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-015",
+    "title": "HR grievance",
+    "department": "HR",
+    "support_team": "HR",
+    "participants": [
+      "Evan Employee",
+      "Harper HR"
+    ],
+    "messages": [
+      {
+        "sender": "Evan Employee",
+        "content": "How do I report a grievance?"
+      },
+      {
+        "sender": "Harper HR",
+        "content": "Report confidentially to HR Operations. We acknowledge within 2 business days."
+      }
+    ],
+    "action_items": [
+      "Contact HR Operations"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-016",
+    "title": "Security training",
+    "department": "Security",
+    "support_team": "Security",
+    "participants": [
+      "Maya Iyer",
+      "Arjun Mehta"
+    ],
+    "messages": [
+      {
+        "sender": "Maya Iyer",
+        "content": "Is security training mandatory?"
+      },
+      {
+        "sender": "Arjun Mehta",
+        "content": "Yes, annually. It's tracked in NovaPortal."
+      }
+    ],
+    "action_items": [
+      "Complete training"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-017",
+    "title": "Network outage status",
+    "department": "Network Support",
+    "support_team": "Network Support",
+    "participants": [
+      "Evan Employee",
+      "Noah Nair"
+    ],
+    "messages": [
+      {
+        "sender": "Evan Employee",
+        "content": "Is there a VPN outage?"
+      },
+      {
+        "sender": "Noah Nair",
+        "content": "Check status updates from Network Support. Avoid repeated reconnect attempts during outage."
+      }
+    ],
+    "action_items": [
+      "Monitor status"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-018",
+    "title": "NovaPortal policy location",
+    "department": "HR",
+    "support_team": "HR",
+    "participants": [
+      "Dev Patel",
+      "Lina Das"
+    ],
+    "messages": [
+      {
+        "sender": "Dev Patel",
+        "content": "Where can I find HR policies?"
+      },
+      {
+        "sender": "Lina Das",
+        "content": "NovaPortal policy hub and Pulse HR related workflows."
+      }
+    ],
+    "action_items": [
+      "Use NovaPortal"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-019",
+    "title": "Project NetSafe VPN",
+    "department": "Network Support",
+    "support_team": "Engineering",
+    "participants": [
+      "Ravi Kumar",
+      "Noah Nair"
+    ],
+    "messages": [
+      {
+        "sender": "Ravi Kumar",
+        "content": "Who handles NetSafe VPN?"
+      },
+      {
+        "sender": "Noah Nair",
+        "content": "I own NetSafe VPN in Network Support. We coordinate with Security for approvals."
+      }
+    ],
+    "action_items": [
+      "Contact Network Support"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  },
+  {
+    "id": "C-020",
+    "title": "Access review reminder",
+    "department": "Security",
+    "support_team": "Security",
+    "participants": [
+      "Priya Patil",
+      "Samir Sec"
+    ],
+    "messages": [
+      {
+        "sender": "Priya Patil",
+        "content": "When are access reviews due?"
+      },
+      {
+        "sender": "Samir Sec",
+        "content": "Quarterly for sensitive systems per Access Control Policy."
+      }
+    ],
+    "action_items": [
+      "Complete access review"
+    ],
+    "source_type": "conversation",
+    "synthetic_data_notice": "DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.",
+    "access_roles": [
+      "EMPLOYEE",
+      "ADMIN"
+    ],
+    "access_departments": []
+  }
+]

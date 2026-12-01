@@ -1,0 +1,6 @@
+Employee Onboarding Process
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: HR
+Source Type: handbook
+
+New employees complete onboarding in NovaPortal within 7 days. IT provisions accounts, Security assigns required training, and managers assign a buddy. HR Operations owns onboarding checklist completion.

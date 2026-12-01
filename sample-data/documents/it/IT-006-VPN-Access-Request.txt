@@ -1,0 +1,6 @@
+VPN Access Request Procedure
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Network Support
+Source Type: it_guide
+
+VPN access requires manager approval and Security review for privileged access. Standard access is provisioned by Network Support within 2 business days after approval.

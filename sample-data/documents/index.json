@@ -1,0 +1,247 @@
+[
+  {
+    "title": "Leave Policy",
+    "path": "documents\\hr\\HR-001-Leave-Policy.txt",
+    "department": "HR",
+    "source_type": "policy",
+    "summary": "Employees must submit planned leave requests at least 5 business days in advance through NovaPortal. Emergency leave should be reported to manager and HR Operations within 24 hours"
+  },
+  {
+    "title": "Remote Work Policy",
+    "path": "documents\\hr\\HR-002-Remote-Work-Policy.txt",
+    "department": "HR",
+    "source_type": "policy",
+    "summary": "TechNova Solutions allows hybrid remote work with manager approval. Employees must be available during core hours 10:00-16:00 local time. VPN and approved devices are required for "
+  },
+  {
+    "title": "Employee Onboarding Process",
+    "path": "documents\\hr\\HR-003-Onboarding-Process.txt",
+    "department": "HR",
+    "source_type": "handbook",
+    "summary": "New employees complete onboarding in NovaPortal within 7 days. IT provisions accounts, Security assigns required training, and managers assign a buddy. HR Operations owns onboardin"
+  },
+  {
+    "title": "Code of Conduct",
+    "path": "documents\\hr\\HR-004-Code-of-Conduct.txt",
+    "department": "HR",
+    "source_type": "policy",
+    "summary": "Employees must act professionally, protect confidential information, and report concerns to HR or Security. Violations may result in disciplinary action."
+  },
+  {
+    "title": "Performance Review Policy",
+    "path": "documents\\hr\\HR-005-Performance-Review.txt",
+    "department": "HR",
+    "source_type": "policy",
+    "summary": "Performance reviews occur twice yearly. Managers document goals, feedback, and development plans in Pulse HR. Employees may add self-assessment comments."
+  },
+  {
+    "title": "Benefits Overview",
+    "path": "documents\\hr\\HR-006-Benefits-Overview.txt",
+    "department": "HR",
+    "source_type": "handbook",
+    "summary": "Benefits include health insurance, wellness allowance, and learning budget. Eligibility details are maintained by HR Operations. Contact hr-ops@technova.demo for questions."
+  },
+  {
+    "title": "Holiday Calendar and Time Off",
+    "path": "documents\\hr\\HR-007-Time-Off-Holiday.txt",
+    "department": "HR",
+    "source_type": "policy",
+    "summary": "Holiday calendars are published annually by HR. Unused leave carryover limits require manager approval and must comply with local policy."
+  },
+  {
+    "title": "Employee Exit Procedure",
+    "path": "documents\\hr\\HR-008-Employee-Exit.txt",
+    "department": "HR",
+    "source_type": "policy",
+    "summary": "Managers initiate exit checklist. IT disables access within 24 hours of departure. HR conducts exit interview and confirms asset return."
+  },
+  {
+    "title": "Training and Compliance Policy",
+    "path": "documents\\hr\\HR-009-Training-Policy.txt",
+    "department": "HR",
+    "source_type": "policy",
+    "summary": "Security awareness training is mandatory annually. Role-specific training is assigned by department managers and tracked in NovaPortal."
+  },
+  {
+    "title": "Grievance Reporting Process",
+    "path": "documents\\hr\\HR-010-Grievance-Process.txt",
+    "department": "HR",
+    "source_type": "policy",
+    "summary": "Employees can report grievances confidentially to HR Operations. HR acknowledges within 2 business days and investigates according to the grievance procedure."
+  },
+  {
+    "title": "VPN Troubleshooting Guide",
+    "path": "documents\\it\\IT-001-VPN-Troubleshooting.txt",
+    "department": "Network Support",
+    "source_type": "it_guide",
+    "summary": "If VPN is not working: 1) Verify username/password and MFA. 2) Update GlobalProtect VPN client to latest approved version. 3) Check internet connectivity. 4) Restart VPN service/de"
+  },
+  {
+    "title": "Password Reset Guide",
+    "path": "documents\\it\\IT-002-Password-Reset.txt",
+    "department": "IT",
+    "source_type": "it_guide",
+    "summary": "Use SSO self-service password reset first. If locked out, contact IT Helpdesk after identity verification. Do not share OTPs or passwords. Password reset tickets should include emp"
+  },
+  {
+    "title": "Email and MFA Setup",
+    "path": "documents\\it\\IT-003-Email-Setup.txt",
+    "department": "IT",
+    "source_type": "it_guide",
+    "summary": "New users enroll in MFA during onboarding. If MFA codes are delayed, verify device time sync and re-register authenticator. Escalate to IT Helpdesk if unresolved."
+  },
+  {
+    "title": "Device Compliance Checklist",
+    "path": "documents\\it\\IT-004-Device-Compliance.txt",
+    "department": "IT",
+    "source_type": "it_guide",
+    "summary": "Company devices must have disk encryption, EDR agent, latest patches, and approved VPN client. Non-compliant devices may be blocked from remote access."
+  },
+  {
+    "title": "NovaPortal Access Troubleshooting",
+    "path": "documents\\it\\IT-005-NovaPortal-Access.txt",
+    "department": "IT",
+    "source_type": "it_guide",
+    "summary": "For NovaPortal login loops, clear browser cache, verify SSO account is active, and confirm MFA. If issue persists, raise ticket with IT Helpdesk and include screenshot."
+  },
+  {
+    "title": "VPN Access Request Procedure",
+    "path": "documents\\it\\IT-006-VPN-Access-Request.txt",
+    "department": "Network Support",
+    "source_type": "it_guide",
+    "summary": "VPN access requires manager approval and Security review for privileged access. Standard access is provisioned by Network Support within 2 business days after approval."
+  },
+  {
+    "title": "IT Ticket Escalation Matrix",
+    "path": "documents\\it\\IT-007-Ticket-Escalation.txt",
+    "department": "IT",
+    "source_type": "it_guide",
+    "summary": "Password/login: IT Helpdesk. VPN/network: Network Support. Security incidents/phishing: Security Operations. HR systems: HR Operations. Escalate P1 incidents immediately via on-cal"
+  },
+  {
+    "title": "Endpoint Support Guide",
+    "path": "documents\\it\\IT-008-Endpoint-Support.txt",
+    "department": "IT",
+    "source_type": "it_guide",
+    "summary": "Collect device name, OS version, logs, and error screenshots before remote support session. Endpoint Support handles laptop performance, updates, and approved software installs."
+  },
+  {
+    "title": "SSO Troubleshooting Guide",
+    "path": "documents\\it\\IT-009-SSO-Troubleshooting.txt",
+    "department": "IT",
+    "source_type": "it_guide",
+    "summary": "Check account active status, group membership, and MFA enrollment. For application-specific access, confirm role assignment and manager approval."
+  },
+  {
+    "title": "Network Outage Procedure",
+    "path": "documents\\it\\IT-010-Network-Outage.txt",
+    "department": "Network Support",
+    "source_type": "it_guide",
+    "summary": "During outages, Network Support posts status updates in internal channel and updates incident ticket. Employees should avoid repeated reconnect attempts and follow status page."
+  },
+  {
+    "title": "Access Control Policy",
+    "path": "documents\\security\\SEC-001-Access-Control.txt",
+    "department": "Security",
+    "source_type": "security",
+    "summary": "Access follows least privilege. Privileged VPN/admin access requires manager and Security approval. Quarterly access reviews are mandatory for sensitive systems."
+  },
+  {
+    "title": "Security Incident Response",
+    "path": "documents\\security\\SEC-002-Incident-Response.txt",
+    "department": "Security",
+    "source_type": "security",
+    "summary": "Report suspected incidents immediately to Security Operations. Phishing emails must be reported using the Report Phishing button or secops@technova.demo. Do not forward malicious c"
+  },
+  {
+    "title": "Data Classification Policy",
+    "path": "documents\\security\\SEC-003-Data-Classification.txt",
+    "department": "Security",
+    "source_type": "security",
+    "summary": "Data is classified as Public, Internal, Confidential, or Restricted. Confidential and Restricted data must not be shared in unauthorized channels or uploaded to unapproved tools."
+  },
+  {
+    "title": "Acceptable Use Policy",
+    "path": "documents\\security\\SEC-004-Acceptable-Use.txt",
+    "department": "Security",
+    "source_type": "security",
+    "summary": "Use company systems for authorized business purposes. Do not install unapproved software. Protect credentials and lock devices when unattended."
+  },
+  {
+    "title": "MFA and Authentication Policy",
+    "path": "documents\\security\\SEC-005-MFA-Policy.txt",
+    "department": "Security",
+    "source_type": "security",
+    "summary": "MFA is required for VPN, email, and privileged systems. Users must report lost MFA devices to IT Helpdesk immediately. Exceptions require Security approval."
+  },
+  {
+    "title": "Project Atlas Overview",
+    "path": "documents\\projects\\PRJ-001-Project-Atlas.txt",
+    "department": "Engineering",
+    "source_type": "project",
+    "summary": "Project Atlas is an internal knowledge and workflow modernization project owned by Priya Patil (Engineering Manager). Atlas Squad includes Ravi Kumar, Neha Shah, and Sara Kim. It h"
+  },
+  {
+    "title": "NovaPortal Overview",
+    "path": "documents\\projects\\PRJ-002-NovaPortal.txt",
+    "department": "Engineering",
+    "source_type": "project",
+    "summary": "NovaPortal is the employee self-service portal owned by Sara Kim. It supports leave requests, onboarding checklists, and policy access. IT Helpdesk handles login issues; HR Operati"
+  },
+  {
+    "title": "Sentinel IAM Overview",
+    "path": "documents\\projects\\PRJ-003-Sentinel-IAM.txt",
+    "department": "Security",
+    "source_type": "project",
+    "summary": "Sentinel IAM is a security initiative owned by Samir Sec. It focuses on MFA enforcement, access reviews, and privileged access workflows. Network Support and IT coordinate implemen"
+  },
+  {
+    "title": "Pulse HR Overview",
+    "path": "documents\\projects\\PRJ-004-Pulse-HR.txt",
+    "department": "HR",
+    "source_type": "project",
+    "summary": "Pulse HR is owned by Harper HR. It manages leave balances, performance reviews, and HR process automation. HR Operations is the primary support team."
+  },
+  {
+    "title": "NetSafe VPN Overview",
+    "path": "documents\\projects\\PRJ-005-NetSafe-VPN.txt",
+    "department": "Network Support",
+    "source_type": "project",
+    "summary": "NetSafe VPN is owned by Noah Nair. Goal: improve VPN reliability and remote access. Network Support handles VPN incidents and coordinates with Security for access approvals."
+  },
+  {
+    "title": "Employee Handbook - Welcome",
+    "path": "documents\\handbook\\HB-001-Employee-Handbook.txt",
+    "department": "HR",
+    "source_type": "handbook",
+    "summary": "Welcome to TechNova Solutions. This handbook is synthetic demo content. Employees should use NovaPortal for HR requests, IT Helpdesk for technical issues, and Security Operations f"
+  },
+  {
+    "title": "Communication Guidelines",
+    "path": "documents\\handbook\\HB-002-Communication-Guidelines.txt",
+    "department": "HR",
+    "source_type": "handbook",
+    "summary": "Use official channels for policy and approval requests. Informal chat messages are not authoritative policy. Confirm critical decisions in documented systems."
+  },
+  {
+    "title": "Remote Work Handbook",
+    "path": "documents\\handbook\\HB-003-Remote-Work-Handbook.txt",
+    "department": "HR",
+    "source_type": "handbook",
+    "summary": "Remote workers must use approved VPN, secure Wi-Fi, and company-managed devices. Report connectivity issues to Network Support and security concerns to Security Operations."
+  },
+  {
+    "title": "IT Self-Service Handbook",
+    "path": "documents\\handbook\\HB-004-IT-Self-Service.txt",
+    "department": "IT",
+    "source_type": "handbook",
+    "summary": "Common self-service actions: password reset, MFA re-registration, VPN client update, NovaPortal access checks. Escalate unresolved issues via ticketing."
+  },
+  {
+    "title": "Security Essentials Handbook",
+    "path": "documents\\handbook\\HB-005-Security-Essentials.txt",
+    "department": "Security",
+    "source_type": "handbook",
+    "summary": "Always verify sender identity, use MFA, and report suspicious activity. Never share credentials. Follow data classification and acceptable use policies."
+  }
+]

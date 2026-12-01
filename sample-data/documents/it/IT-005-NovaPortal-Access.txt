@@ -1,0 +1,6 @@
+NovaPortal Access Troubleshooting
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: IT
+Source Type: it_guide
+
+For NovaPortal login loops, clear browser cache, verify SSO account is active, and confirm MFA. If issue persists, raise ticket with IT Helpdesk and include screenshot.

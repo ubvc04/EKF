@@ -1,0 +1,47 @@
+[
+  {
+    "id": "P-ATLAS",
+    "name": "Project Atlas",
+    "department": "Engineering",
+    "owner": "Priya Patil",
+    "team": "Atlas Squad",
+    "status": "Active",
+    "description": "Internal knowledge and workflow platform modernization."
+  },
+  {
+    "id": "P-NOVA",
+    "name": "NovaPortal",
+    "department": "Engineering",
+    "owner": "Sara Kim",
+    "team": "Portal Team",
+    "status": "Active",
+    "description": "Employee self-service portal."
+  },
+  {
+    "id": "P-SENTINEL",
+    "name": "Sentinel IAM",
+    "department": "Security",
+    "owner": "Samir Sec",
+    "team": "Security Team",
+    "status": "Active",
+    "description": "Identity and access hardening initiative."
+  },
+  {
+    "id": "P-PULSE",
+    "name": "Pulse HR",
+    "department": "HR",
+    "owner": "Harper HR",
+    "team": "HR Ops",
+    "status": "Active",
+    "description": "HR process automation and policy hub."
+  },
+  {
+    "id": "P-NETSAFE",
+    "name": "NetSafe VPN",
+    "department": "Network Support",
+    "owner": "Noah Nair",
+    "team": "Network Support",
+    "status": "Active",
+    "description": "VPN reliability and remote access improvements."
+  }
+]

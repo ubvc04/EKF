@@ -1,0 +1,6 @@
+Security Incident Response
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Security
+Source Type: security
+
+Report suspected incidents immediately to Security Operations. Phishing emails must be reported using the Report Phishing button or secops@technova.demo. Do not forward malicious content.

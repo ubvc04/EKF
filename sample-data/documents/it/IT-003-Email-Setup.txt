@@ -1,0 +1,6 @@
+Email and MFA Setup
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: IT
+Source Type: it_guide
+
+New users enroll in MFA during onboarding. If MFA codes are delayed, verify device time sync and re-register authenticator. Escalate to IT Helpdesk if unresolved.

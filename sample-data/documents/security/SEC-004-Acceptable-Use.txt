@@ -1,0 +1,6 @@
+Acceptable Use Policy
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Security
+Source Type: security
+
+Use company systems for authorized business purposes. Do not install unapproved software. Protect credentials and lock devices when unattended.

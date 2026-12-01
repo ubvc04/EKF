@@ -1,0 +1,6 @@
+NetSafe VPN Overview
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: Network Support
+Source Type: project
+
+NetSafe VPN is owned by Noah Nair. Goal: improve VPN reliability and remote access. Network Support handles VPN incidents and coordinates with Security for access approvals.

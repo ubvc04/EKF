@@ -1,0 +1,6 @@
+Endpoint Support Guide
+DEMONSTRATION DATA - TechNova Solutions (synthetic). Not actual LTM policy.
+Department: IT
+Source Type: it_guide
+
+Collect device name, OS version, logs, and error screenshots before remote support session. Endpoint Support handles laptop performance, updates, and approved software installs.
